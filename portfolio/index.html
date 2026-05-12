@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            margin: 0;
+            min-height: 100vh;
+
+            background: linear-gradient(to bottom, #006400 0%,#9ACD32 100%);
+
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        header{ 
+              background: linear-gradient(to bottom, #ffffff 0%,#669999 100%);
+            color:black;
+            padding:20px 0;
+        }
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            width:90%;
+            margin:auto;
+        }
+
+        nav h1{
+            font-size:28px;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            
+        }
+
+        nav ul li{
+            margin-left:20px;
+        }
+
+        nav ul li a{
+            color:black;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        .hero{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:60px 10%;
+             background: linear-gradient(to bottom, #ffffff 0%,#669999 100%);
+            color:black;
+            font-size:20px;
+        }
+
+        .hero-text{
+            width:50%;
+        }
+
+        .hero-text h2{
+            font-size:40px;
+            margin-bottom:15px;
+        }
+
+        .hero-text p{
+            margin-bottom:20px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:10px 20px;
+            background:black;
+            color:white;
+            text-decoration:none;
+            border-radius:5px;
+        }
+
+        .hero img{
+            width:300px;
+            border-radius:10px;
+        }
+
+        .about{
+            display:flex;
+            align-items:center;
+            padding:60px 10%;
+          
+             background: linear-gradient(to bottom, #ffffff 0%,#669999 100%);
+        }
+
+        .about img{
+            width:250px;
+            border-radius:10px;
+            margin-right:40px;
+        }
+
+        .about-text h2{
+            margin-bottom:20px;
+            color:#333;
+        }
+
+        .skills{
+            padding:60px 10%;
+
+             background: linear-gradient(to bottom, #ffffff 0%,#669999 100%);
+        }
+
+        .skills h2{
+            margin-bottom:20px;
+        }
+
+        .skills ul{
+            list-style:square;
+            margin-left:20px;
+        }
+
+        .projects{
+            padding:60px 10%;
+            
+             background: linear-gradient(to bottom, #ffffff 0%,#669999 100%);
+        }
+
+        .project-container{
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .project-card{
+            background:white;
+            padding:20px;
+            width:300px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .project-card img{
+            width:100%;
+            border-radius:10px;
+        }
+
+
+        .resume{
+            padding:60px 10%;
+            
+             background: linear-gradient(to bottom, #ffffff 0%,#669999 100%);
+            text-align:center;
+        }
+
+        .contact{
+            padding:60px 10%;
+
+             background: linear-gradient(to bottom, #ffffff 0%,#669999 100%);
+        }
+
+        .contact h2{
+            margin-bottom:20px;
+        }
+
+     
+        footer{
+            
+             background: linear-gradient(to bottom, #ffffff 0%,#669999 100%);
+            color:black;
+            text-align:center;
+            padding:20px;
+        }
+
+
+        @media(max-width:768px){
+
+            .hero,
+            .about{
+                flex-direction:column;
+                text-align:center;
+            }
+
+            .hero-text,
+            .about-text{
+                width:100%;
+            }
+
+            .hero img,
+            .about img{
+                margin-top:20px;
+                margin-right:0;
+            }
+
+            nav{
+                flex-direction:column;
+            }
+
+            nav ul{
+                margin-top:10px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    
+    <header>
+        <nav>
+            <h1>My Portfolio</h1>
+
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contacts">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <section class="hero" id="hero">
+
+        <div class="hero-text">
+            <h2>Hello, I'm ROSHNI</h2>
+
+            <p>
+                I am a Professional Web Developer and Designer.
+                I create responsive and attractive websites using
+                HTML, CSS, and JavaScript.
+            </p>
+
+            <a href="#" class="btn">Hire Me</a>
+        </div>
+
+        <img src="C:\Users\eswar\OneDrive\Desktop\coddsoft\portfolio\roshni portfolio.jpeg" alt="Profile Image">
+
+    </section>
+
+    
+    <section class="about" id="about">
+
+        <img src="C:\Users\eswar\OneDrive\Desktop\coddsoft\portfolio\roshni portfolio.jpeg" alt="About Image">
+
+        <div class="about-text">
+            <h2>About Me</h2>
+
+            <p>
+                I am a passionate web developer with good knowledge
+                of front-end technologies. I enjoy building clean,
+                responsive, and user-friendly websites.
+            </p>
+
+            <p>
+                I have experience in HTML, CSS, JavaScript,
+                Bootstrap, and basic React development.
+            </p>
+        </div>
+
+    </section>
+
+   
+    <section class="skills" id="skills">
+
+        <h2>My Skills</h2>
+
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>Bootstrap</li>
+            <li>React JS</li>
+            <li>Responsive Web Design</li>
+        </ul>
+
+    </section>
+
+    
+    <section class="projects" id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <img src="C:\Users\eswar\OneDrive\Desktop\coddsoft\portfolio\eiffel PM.jpeg" alt="Project 1">
+
+                <h3>Portfolio Website</h3>
+
+                <p>
+                    A responsive personal portfolio website using
+                    HTML and CSS.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <img src="C:\Users\eswar\OneDrive\Desktop\coddsoft\portfolio\tower 9.16.23 PM.jpeg"  alt="Project 2">
+
+                <h3>Student Login Page</h3>
+
+                <p>
+                    A login page project designed with HTML, CSS,
+                    and JavaScript validation.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <img src="C:\Users\eswar\OneDrive\Desktop\coddsoft\portfolio\WhatsApp Image 2026-05-10 at 9.16.23 PM.jpeg" alt="Project 3">
+
+                <h3>students learning website</h3>
+
+                <p>
+                    students can collaborate and learn together.They can tutor each other.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    
+    <section class="resume" id="resume">
+
+        <h2>Resume</h2>
+
+        <p>Click below to download my resume.</p>
+        <br>
+
+        <a href="C:\Users\eswar\OneDrive\Desktop\coddsoft\portfolio\Updated_Resume_Roshni.docx" download class="btn">
+            Download Resume
+        </a>
+
+    </section>
+
+   
+    <section class="contact" id="contacts">
+
+        <h2>Contact Me</h2>
+
+        <p><strong>Email:</strong> jammalamaduguroshni@gmail.com</p>
+
+        <p><strong>Phone:</strong> +91 7981187300</p>
+
+        <p><strong>Location:</strong> ongole,India</p>
+
+    </section>
+
+   
+    <footer>
+
+        <p>
+            © 2026 My Portfolio | All Rights Reserved
+        </p>
+
+    </footer>
+
+</body>
+</html>
